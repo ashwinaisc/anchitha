@@ -74,7 +74,7 @@ if (!reducedMotion.matches) {
     petals.appendChild(petal);
   }
 }
-const weddingDate = new Date('2026-12-24T10:30:00+05:30').getTime();
+const weddingDate = new Date('2027-01-02T10:30:00+05:30').getTime();
 function updateCountdown() {
   const remaining = Math.max(0, Math.floor((weddingDate-Date.now())/1000));
   const values = {days:Math.floor(remaining/86400), hours:Math.floor(remaining/3600)%24, minutes:Math.floor(remaining/60)%60, seconds:remaining%60};
@@ -120,7 +120,7 @@ rsvpForm.addEventListener('submit', async event => {
   submitButton.textContent = 'Sending RSVP…';
   status.textContent = 'Please wait while we save your response.';
   try {
-    await fetch(rsvpEndpoint, {method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name,phone,count,version:'Ashwin friends'})});
+    await fetch(rsvpEndpoint, {method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name,phone,count,version:'Anchitha and Sibin'})});
     status.textContent = `Thank you, ${name}. Your RSVP for ${count} ${count === '1' ? 'guest' : 'guests'} has been received.`;
     submitButton.textContent = 'RSVP received';
   } catch (error) {
