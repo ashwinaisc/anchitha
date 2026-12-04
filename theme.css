@@ -1,0 +1,57 @@
+:root{--paper:#fff9fc;--wine:#79234e;--ink:#4c1735;--muted:#785768;--line:#d99ab9}
+body{background:#fff9fc;color:var(--ink)}
+header{background:#fff9fceb;border-color:#e5b4ca;backdrop-filter:blur(12px)}
+.card-cover{background:#f8e9f1}
+.closed-card{width:min(720px,94vw);height:min(850px,90svh);border:1px solid #d9a8c1;border-radius:22px;background:#fff9fc;box-shadow:0 25px 70px #84335730}
+.closed-card:after{border-color:#e3b5cb;border-radius:13px}
+.closed-card-art{background:linear-gradient(#fff9fc18,#fff9fc18),url('floral-top.webp') top center/100% auto no-repeat,url('floral-bottom.webp') bottom center/100% auto no-repeat}
+.closed-card-copy{background:radial-gradient(ellipse,#fff9fcf5 0 28%,#fff9fcaa 65%,transparent 82%)}
+.closed-card-names,.closed-card-date{color:#5d153e}
+.ribbon-half{background:linear-gradient(#d889a8,#bd648b 50%,#9b426d)}
+.ribbon-seal{background:#762449;border-color:#e6adc8;box-shadow:0 8px 24px #7e2f5966,inset 0 0 0 5px #ffffff20}
+.ribbon-seal:hover{background:#94365f}.seal-caption{fill:#fff8fb}
+.hero{background:#fff8fc}
+.hero-art{background:radial-gradient(ellipse at center,#fff9fc 17%,#fff9fcbd 48%,transparent 77%),url('floral-top.webp') top center/100% auto no-repeat,url('floral-bottom.webp') bottom center/100% auto no-repeat;opacity:1}
+.hero-frame{border-color:#e9bcd0}.hero-frame:after{border-color:#ecc9da}
+.hero-content{max-width:760px}.cross,.ornament{color:#b36a8b}
+.bible-verse p,.small-note,.signature{color:#6b2349}
+.intro{font-size:clamp(20px,2.2vw,25px);line-height:1.5}
+h1{color:#5d153e}h1 i,h2 em{color:#ae5f82}
+.button{border:0;border-radius:999px;background:linear-gradient(115deg,#9b3869,#681942);box-shadow:0 9px 20px #7d28532b;cursor:pointer}
+.button:hover{background:#842b59}
+.invitation,.family,.celebration,.guest-note,.rsvp,.closing{background-color:#fff9fc;background-image:url('floral-top.webp'),url('floral-bottom.webp');background-position:top center,bottom center;background-size:100% auto,100% auto;background-repeat:no-repeat}
+.section{padding-block:clamp(105px,11vw,150px)}
+.invitation:before,.invitation:after,.family:before,.family:after{background:#e8bcd0}
+.family-grid{border:0;gap:24px;max-width:950px}
+.family-grid article{border:1px solid #e4b2ca;border-radius:22px;background:#fff9fce8;box-shadow:0 12px 30px #a54a7510}
+.family-grid article+article{border:1px solid #e4b2ca}
+.wedding-details{border-color:#e4b2ca;background:#fff9fce8;border-radius:22px}
+.guest-note .sharing strong{color:#802350}
+.form-field input,.phone-control select{background:#fffafd;border-color:#dba8c1;border-radius:10px}
+.phone-control select{border-radius:10px 0 0 10px}.phone-control input{border-radius:0 10px 10px 0}
+.closing{color:var(--ink)}.closing h2 em,.closing .eyebrow{color:#9a3b69}
+.countdown>div{padding:8px 14px;border:1px solid #e9bfd3;border-radius:14px;background:#fae8f1}
+.countdown b{color:#bb82a0}
+.calendar-reminder{color:#7d2552;border-color:#bd769b;border-radius:999px;background:#fff9fc}
+.calendar-reminder:hover{background:#f6e0eb;color:#702044}
+.music-toggle{background:#fff9fce8;border-color:#dca8c1;border-radius:999px}
+footer{background:#fff9fc;color:#5d153e}
+@media(max-width:700px){
+ .closed-card{width:min(430px,94vw);height:min(760px,90svh)}
+ .closed-card-art{background-size:auto 28%,auto 28%}
+ .closed-card-copy{--cover-name-size:clamp(40px,12vw,65px);--cover-seal-gap:104px;padding:22px}
+ .closed-card-names{letter-spacing:-2px}
+ .hero{min-height:800px!important}
+ .hero-art{background-size:auto 20%,auto 20%}
+ .hero-content{padding:115px 22px 125px;background:radial-gradient(ellipse,#fff9fcf5 0 50%,#fff9fcaa 75%,transparent 100%)}
+ .hero h1{font-size:clamp(64px,18vw,90px);line-height:.9}
+ .hero .intro{max-width:340px}
+ .section{padding:115px 22px;background-size:auto 110px,auto 110px}
+ .family-grid{grid-template-columns:1fr;gap:16px}
+ .family-grid article{padding:28px 20px}
+ .family-grid article+article{border:1px solid #e4b2ca}
+ .family-grid h3{font-size:clamp(27px,7vw,34px)}
+ .countdown{gap:5px}.countdown>div{padding:6px;min-width:56px}
+ .countdown strong{font-size:clamp(29px,9vw,42px)}.countdown b{font-size:17px}
+ .contact-numbers{overflow-wrap:anywhere}
+}
