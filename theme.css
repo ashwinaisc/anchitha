@@ -36,6 +36,9 @@ h1{color:#5d153e}h1 i,h2 em{color:#ae5f82}
 .calendar-reminder:hover{background:#f6e0eb;color:#702044}
 .music-toggle{background:#fff9fce8;border-color:#dca8c1;border-radius:999px}
 footer{background:#fff9fc;color:#5d153e}
+/* Keep the watercolor in the margins and let its edges dissolve into the paper. */
+.closed-card-art,.hero-art{background-size:100% 100%,72% auto,72% auto;background-color:#fff9fc}
+.invitation,.family,.celebration,.guest-note,.rsvp,.closing{background-size:72% auto,72% auto}
 @media(max-width:700px){
  .closed-card{width:min(430px,94vw);height:min(760px,90svh)}
  .closed-card-art{background-size:auto 28%,auto 28%}
@@ -54,4 +57,6 @@ footer{background:#fff9fc;color:#5d153e}
  .countdown{gap:5px}.countdown>div{padding:6px;min-width:56px}
  .countdown strong{font-size:clamp(29px,9vw,42px)}.countdown b{font-size:17px}
  .contact-numbers{overflow-wrap:anywhere}
+ .closed-card-art,.hero-art{background-size:100% 100%,105% auto,105% auto}
+ .section{background-size:105% auto,105% auto}
 }
