@@ -72,12 +72,3 @@ footer{background:#fff9fc;color:#5d153e}
  .closed-card-copy .closed-card-date{top:67%;font-size:12px}
  .ribbon-seal{background:#762449!important;border-color:#e6adc8!important}
 }
-/* One transparent vector motif replaces all rectangular floral crops. */
-.closed-card-art,.hero-art{background-color:transparent!important;background-image:url('floral-divider.svg')!important;background-repeat:no-repeat!important;background-position:center bottom!important;background-size:min(78vw,560px) auto!important}
-.invitation,.family,.celebration,.guest-note,.rsvp,.closing{background-color:#fff9fc;background-image:url('floral-divider.svg');background-repeat:no-repeat;background-position:center bottom;background-size:min(55vw,420px) auto}
-.section{padding-bottom:clamp(155px,15vw,200px)}
-@media(max-width:700px){
- .closed-card-art,.hero-art{background-image:url('floral-divider.svg')!important;background-position:center bottom!important;background-size:min(95vw,390px) auto!important}
- .invitation,.family,.celebration,.guest-note,.rsvp,.closing{background-image:url('floral-divider.svg');background-position:center bottom;background-size:min(86vw,360px) auto}
- .section{padding-bottom:145px}
-}
