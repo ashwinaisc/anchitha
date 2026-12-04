@@ -1,7 +1,9 @@
 document.documentElement.classList.add('js');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const openButton = document.getElementById('open-invitation');
+const unfoldButton = document.querySelector('.reveal-scroll-cue');
 const invitationContent = document.getElementById('invitation-content');
+const invitationSection = document.getElementById('invitation');
 const siteHeader = document.querySelector('header');
 const siteFooter = document.querySelector('footer');
 const siteMain = document.querySelector('main');
@@ -45,21 +47,25 @@ ribbonButton.addEventListener('click', () => {
   }, openDelay);
 });
 
-openButton.addEventListener('click', () => {
+function openInvitation() {
   openButton.setAttribute('aria-expanded', 'true');
+  unfoldButton.hidden = false;
   invitationContent.hidden = false;
   siteFooter.hidden = false;
   siteHeader.removeAttribute('aria-hidden');
   document.body.classList.remove('invitation-locked');
-  requestAnimationFrame(() => requestAnimationFrame(() => {
-    const invitationSection = document.getElementById('invitation');
-    const invitationTop = invitationSection.getBoundingClientRect().top + window.scrollY;
-    window.scrollTo({
-      top: invitationTop,
-      behavior: reducedMotion.matches ? 'auto' : 'smooth',
-    });
-  }));
-});
+  requestAnimationFrame(() => requestAnimationFrame(scrollToRevealedInvitation));
+}
+openButton.addEventListener('click', openInvitation);
+unfoldButton.addEventListener('click', scrollToRevealedInvitation);
+function scrollToRevealedInvitation() {
+  const floralSpace = parseFloat(getComputedStyle(invitationSection).paddingTop);
+  const invitationTop = invitationSection.getBoundingClientRect().top + window.scrollY;
+  window.scrollTo({
+    top: invitationTop + floralSpace * 0.55,
+    behavior: reducedMotion.matches ? 'auto' : 'smooth',
+  });
+}
 if ('IntersectionObserver' in window) {
   const observer = new IntersectionObserver(entries => entries.forEach(entry => {
     if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
