@@ -36,6 +36,7 @@ h1{color:#5d153e}h1 i,h2 em{color:#ae5f82}
 .calendar-reminder:hover{background:#f6e0eb;color:#702044}
 .music-toggle{background:#fff9fce8;border-color:#dca8c1;border-radius:999px}
 footer{background:#fff9fc;color:#5d153e}
+.wedding-monogram{filter:none!important}
 /* Keep the watercolor in the margins and let its edges dissolve into the paper. */
 .closed-card-art,.hero-art{background-size:100% 100%,72% auto,72% auto;background-color:#fff9fc}
 .invitation,.family,.celebration,.guest-note,.rsvp,.closing{background-size:72% auto,72% auto}
