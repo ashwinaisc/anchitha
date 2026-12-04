@@ -25,6 +25,9 @@ h1{color:#5d153e}h1 i,h2 em{color:#ae5f82}
 .family-grid{border:0;gap:24px;max-width:950px}
 .family-grid article{border:1px solid #e4b2ca;border-radius:22px;background:#fff9fce8;box-shadow:0 12px 30px #a54a7510}
 .family-grid article+article{border:1px solid #e4b2ca}
+.family{min-height:0;display:block}
+.family>.reveal{width:min(1080px,100%);margin:auto;padding:0;border:0;background:transparent;box-shadow:none;backdrop-filter:none}
+.family-grid{background:transparent}
 .wedding-details{border-color:#e4b2ca;background:#fff9fce8;border-radius:22px}
 .guest-note .sharing strong{color:#802350}
 .form-field input,.phone-control select{background:#fffafd;border-color:#dba8c1;border-radius:10px}
