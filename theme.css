@@ -59,4 +59,11 @@ footer{background:#fff9fc;color:#5d153e}
  .contact-numbers{overflow-wrap:anywhere}
  .closed-card-art,.hero-art{background-size:100% 100%,105% auto,105% auto}
  .section{background-size:105% auto,105% auto}
+ /* Replace the legacy mobile artwork and keep the names clear of the seal. */
+ .closed-card-art,.hero-art{background-color:#fff9fc!important;background-image:url('floral-top.webp'),url('floral-bottom.webp')!important;background-position:top center,bottom center!important;background-repeat:no-repeat!important;background-size:110% auto,110% auto!important}
+ .closed-card-copy{background:radial-gradient(ellipse,#fff9fcf5 0 38%,#fff9fccc 68%,transparent 90%)}
+ .closed-card-copy .closed-card-names{position:absolute;top:29%;left:12px;right:12px;margin:0;font-size:clamp(36px,10vw,58px);line-height:1.05}
+ .closed-card-copy .closed-card-names i{display:inline;height:auto;opacity:1;margin:0 .08em;font-size:.65em}
+ .closed-card-copy .closed-card-date{top:67%;font-size:12px}
+ .ribbon-seal{background:#762449!important;border-color:#e6adc8!important}
 }
