@@ -89,7 +89,7 @@ function updateCountdown() {
 updateCountdown();setInterval(updateCountdown,1000);
 
 const rsvpForm = document.getElementById('rsvp-form');
-const rsvpEndpoint = 'https://script.google.com/macros/s/AKfycbxpUiYypbq7EvVJua0eQr9CeYtKOEV4XZhBYlo0M4-cbN9CL9vG86ONZO-l1k4Rfq0x/exec';
+const rsvpEndpoint = 'https://script.google.com/macros/s/AKfycbyjvRmJhNAm5OpaVG0o3CKKMU9mvt75NCsdf11L9dynGs1ZAZdb0Oy1R1_1hPVFRR8t3A/exec';
 const phoneInput = rsvpForm.elements.phone;
 const countryCodeInput = rsvpForm.elements.countryCode;
 function getValidInternationalMobile() {
@@ -126,7 +126,14 @@ rsvpForm.addEventListener('submit', async event => {
   submitButton.textContent = 'Sending RSVP…';
   status.textContent = 'Please wait while we save your response.';
   try {
-    await fetch(rsvpEndpoint, {method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({name,phone,count,version:'Anchitha and Sibin'})});
+    const response = await fetch(rsvpEndpoint, {
+      method: 'POST',
+      headers: {'Content-Type': 'text/plain;charset=utf-8'},
+      body: JSON.stringify({name, phone, count}),
+    });
+    if (!response.ok || (await response.json()).saved !== true) {
+      throw new Error('RSVP was not saved');
+    }
     status.textContent = `Thank you, ${name}. Your RSVP for ${count} ${count === '1' ? 'guest' : 'guests'} has been received.`;
     submitButton.textContent = 'RSVP received';
   } catch (error) {
