@@ -164,6 +164,14 @@ footer{flex-direction:column;align-items:center;gap:9px;text-align:center;backgr
  .countdown{gap:4px}.countdown>div{padding:6px 3px;min-width:0}
  .countdown span{font-size:clamp(7px,2vw,9px);letter-spacing:.5px}
  .countdown strong{font-size:clamp(29px,9vw,42px)}.countdown b{font-size:17px}
+ .closing-monogram{
+  width:clamp(90px,26vw,112px);
+  height:auto;
+  aspect-ratio:1;
+  margin:24px auto 0;
+  padding:0;
+  background:none;
+ }
  .contact-numbers{overflow-wrap:anywhere}
  .closed-card-art,.hero-art{background-size:100% 100%,105% auto,105% auto}
  /* Replace the legacy mobile artwork and keep the names clear of the seal. */
